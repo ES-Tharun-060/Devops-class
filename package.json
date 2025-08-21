@@ -1,0 +1,7 @@
+{
+    "Name":"Hello-Devops",
+    "version":"1.0.0",
+    "scripts": {
+        "test":"note test js"
+    }
+}
